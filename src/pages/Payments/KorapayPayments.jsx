@@ -1,7 +1,7 @@
 import KoraPayment from "kora-checkout";
 import Swal from "sweetalert2";
 
-const KORAPAY_KEY = "pk_live_KxNb5jDg18CQtJWzJt1RdgyMNsRo4D9NanrmE7nP";
+const KORAPAY_KEY = import.meta.env.VITE_KORA_PUBLIC_KEY;
 
 export default function KorapayPayments({ 
   price, 
