@@ -275,8 +275,9 @@ export default function PaymentPage({ setUserData }) {
       case "paystack":
         return <PaystackPayments {...commonProps} />;
       case "korapay":
+        return currency === "KES" ? <PaystackPayments {...commonProps} /> : <KorapayPayments {...commonProps} />;
       default:
-        return /*currency === "KES" ? <PaystackPayments {...commonProps} /> :*/ <KorapayPayments {...commonProps} />;
+        return currency === "KES" ? <PaystackPayments {...commonProps} /> : <KorapayPayments {...commonProps} />;
     }
   };
 
